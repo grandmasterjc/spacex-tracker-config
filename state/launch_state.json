@@ -66,11 +66,11 @@
     },
     "5591cfa3-6336-41ab-a37a-7c57aa28ab5f": {
       "net": "2026-12-05T21:00:00Z",
-      "status_id": 6,
-      "status_name": "Launch in Flight",
+      "status_id": 3,
+      "status_name": "Launch Successful",
       "name": "Falcon 9 Block 5 | NROL-132",
       "last_notified_net": "2026-12-05T21:00:00Z",
-      "last_notified_status_id": 1
+      "last_notified_status_id": 3
     },
     "8bf5f61e-a7e1-41e6-aede-7b87e4beebab": {
       "net": "2026-12-04T12:55:00Z",
@@ -89,5 +89,5 @@
       "last_notified_status_id": 1
     }
   },
-  "updated_at": "2026-12-05T22:48:11Z"
+  "updated_at": "2026-12-06T03:34:51Z"
 }
