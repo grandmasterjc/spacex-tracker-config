@@ -74,12 +74,12 @@
     },
     "b0dc988c-ea4a-423f-81b6-6b0fbe7cc17c": {
       "net": "2026-12-07T15:50:00Z",
-      "status_id": 1,
-      "status_name": "Go for Launch",
+      "status_id": 3,
+      "status_name": "Launch Successful",
       "name": "Falcon 9 Block 5 | OneWeb 21",
       "last_notified_net": "2026-12-07T15:50:00Z",
-      "last_notified_status_id": 1
+      "last_notified_status_id": 3
     }
   },
-  "updated_at": "2026-12-07T11:58:23Z"
+  "updated_at": "2026-12-08T01:49:34Z"
 }
