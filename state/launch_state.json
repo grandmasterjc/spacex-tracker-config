@@ -79,7 +79,15 @@
       "name": "Falcon 9 Block 5 | OneWeb 21",
       "last_notified_net": "2026-12-07T15:50:00Z",
       "last_notified_status_id": 3
+    },
+    "8fca9e92-5fe8-405e-8713-a4c9ccff9c95": {
+      "net": "2026-12-10T14:01:00Z",
+      "status_id": 1,
+      "status_name": "Go for Launch",
+      "name": "Falcon 9 Block 5 | NROL-53",
+      "last_notified_net": "2026-12-10T14:01:00Z",
+      "last_notified_status_id": 1
     }
   },
-  "updated_at": "2026-12-08T12:36:51Z"
+  "updated_at": "2026-12-08T23:46:59Z"
 }
