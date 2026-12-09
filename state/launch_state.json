@@ -81,7 +81,7 @@
       "last_notified_status_id": 3
     },
     "8fca9e92-5fe8-405e-8713-a4c9ccff9c95": {
-      "net": "2026-12-10T14:01:00Z",
+      "net": "2026-12-10T14:00:00Z",
       "status_id": 1,
       "status_name": "Go for Launch",
       "name": "Falcon 9 Block 5 | NROL-53",
@@ -89,5 +89,5 @@
       "last_notified_status_id": 1
     }
   },
-  "updated_at": "2026-12-08T23:46:59Z"
+  "updated_at": "2026-12-09T08:00:50Z"
 }
