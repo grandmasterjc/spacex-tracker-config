@@ -81,13 +81,13 @@
       "last_notified_status_id": 3
     },
     "204d06d4-dc38-4551-9f8b-129db30504c5": {
-      "net": "2026-12-14T00:11:00Z",
+      "net": "2026-12-14T02:10:58Z",
       "status_id": 1,
       "status_name": "Go for Launch",
       "name": "Falcon 9 Block 5 | USSF-321",
-      "last_notified_net": "2026-12-14T00:11:00Z",
+      "last_notified_net": "2026-12-14T02:10:58Z",
       "last_notified_status_id": 1
     }
   },
-  "updated_at": "2026-12-13T03:14:18Z"
+  "updated_at": "2026-12-13T18:01:29Z"
 }
