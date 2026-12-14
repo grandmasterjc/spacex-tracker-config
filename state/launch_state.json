@@ -1,13 +1,5 @@
 {
   "launches": {
-    "0f867f0c-5422-4d44-93b8-d7faaae7019b": {
-      "net": "2026-11-13T22:47:36Z",
-      "status_id": 3,
-      "status_name": "Launch Successful",
-      "name": "Starship | Starlink Group 31-2 (Starship Flight 15)",
-      "last_notified_net": "2026-11-13T22:47:36Z",
-      "last_notified_status_id": 3
-    },
     "76617033-4dc0-4448-b50c-e5b0d5a18539": {
       "net": "2026-11-21T04:20:35Z",
       "status_id": 3,
@@ -82,12 +74,12 @@
     },
     "204d06d4-dc38-4551-9f8b-129db30504c5": {
       "net": "2026-12-14T02:10:58Z",
-      "status_id": 1,
-      "status_name": "Go for Launch",
+      "status_id": 3,
+      "status_name": "Launch Successful",
       "name": "Falcon 9 Block 5 | USSF-321",
       "last_notified_net": "2026-12-14T02:10:58Z",
-      "last_notified_status_id": 1
+      "last_notified_status_id": 3
     }
   },
-  "updated_at": "2026-12-13T18:01:29Z"
+  "updated_at": "2026-12-14T07:48:04Z"
 }
