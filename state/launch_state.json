@@ -82,12 +82,20 @@
     },
     "05ffd064-8ad7-417e-a36c-905f046c602f": {
       "net": "2026-12-17T06:19:16Z",
-      "status_id": 6,
-      "status_name": "Launch in Flight",
+      "status_id": 3,
+      "status_name": "Launch Successful",
       "name": "Falcon 9 Block 5 | USSF-491",
       "last_notified_net": "2026-12-17T06:19:16Z",
+      "last_notified_status_id": 3
+    },
+    "9b9db235-8ffb-4569-b09b-0e852ad231a0": {
+      "net": "2026-12-19T08:53:00Z",
+      "status_id": 1,
+      "status_name": "Go for Launch",
+      "name": "Falcon 9 Block 5 | Amazon Leo (LF-04)",
+      "last_notified_net": "2026-12-19T08:53:00Z",
       "last_notified_status_id": 1
     }
   },
-  "updated_at": "2026-12-17T07:49:06Z"
+  "updated_at": "2026-12-17T14:44:47Z"
 }
