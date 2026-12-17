@@ -95,7 +95,15 @@
       "name": "Falcon 9 Block 5 | Amazon Leo (LF-04)",
       "last_notified_net": "2026-12-19T08:53:00Z",
       "last_notified_status_id": 1
+    },
+    "3cdb9dee-b5cb-406c-bbd1-06a219930fb7": {
+      "net": "2026-12-19T16:35:00Z",
+      "status_id": 1,
+      "status_name": "Go for Launch",
+      "name": "Falcon 9 Block 5 | Starlink Group 15-21",
+      "last_notified_net": "2026-12-19T16:35:00Z",
+      "last_notified_status_id": 1
     }
   },
-  "updated_at": "2026-12-17T14:44:47Z"
+  "updated_at": "2026-12-17T19:24:33Z"
 }
