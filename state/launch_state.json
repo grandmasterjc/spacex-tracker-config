@@ -89,21 +89,21 @@
       "last_notified_status_id": 3
     },
     "3cdb9dee-b5cb-406c-bbd1-06a219930fb7": {
-      "net": "2026-12-20T20:59:29Z",
+      "net": "2026-12-23T20:02:00Z",
       "status_id": 1,
       "status_name": "Go for Launch",
       "name": "Falcon 9 Block 5 | Starlink Group 15-21",
-      "last_notified_net": "2026-12-20T20:59:29Z",
+      "last_notified_net": "2026-12-23T20:02:00Z",
       "last_notified_status_id": 1
     },
     "82873f6f-dc68-46bd-a3cb-456a3871ed27": {
-      "net": "2026-12-21T21:10:35Z",
-      "status_id": 1,
-      "status_name": "Go for Launch",
+      "net": "2026-12-21T21:13:57Z",
+      "status_id": 6,
+      "status_name": "Launch in Flight",
       "name": "Starship | Starlink Group 31-3 (Starship Flight 16)",
       "last_notified_net": "2026-12-21T21:10:35Z",
       "last_notified_status_id": 1
     }
   },
-  "updated_at": "2026-12-21T19:29:15Z"
+  "updated_at": "2026-12-22T01:49:04Z"
 }
