@@ -73,11 +73,11 @@
       "last_notified_status_id": 3
     },
     "3cdb9dee-b5cb-406c-bbd1-06a219930fb7": {
-      "net": "2026-12-26T20:00:00Z",
+      "net": "2026-12-26T20:07:45Z",
       "status_id": 1,
       "status_name": "Go for Launch",
       "name": "Falcon 9 Block 5 | Starlink Group 15-21",
-      "last_notified_net": "2026-12-26T20:00:00Z",
+      "last_notified_net": "2026-12-26T20:07:45Z",
       "last_notified_status_id": 1
     },
     "82873f6f-dc68-46bd-a3cb-456a3871ed27": {
@@ -89,5 +89,5 @@
       "last_notified_status_id": 3
     }
   },
-  "updated_at": "2026-12-26T13:43:33Z"
+  "updated_at": "2026-12-26T18:29:01Z"
 }
